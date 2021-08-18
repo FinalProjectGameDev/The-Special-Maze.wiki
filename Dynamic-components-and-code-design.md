@@ -13,8 +13,7 @@
       5. **CanvasManager -** Will be created at the beginning of the game and destroyed at the end of the game.
       6. **Camera -** Deliver to the player what he needs to see from the scene. will be created at the beginning of the game and destroyed at the end 
             of the game.
-      
-      11. **handle**
+
 
 ### _Section 2 -The behaviors:_
 ***
