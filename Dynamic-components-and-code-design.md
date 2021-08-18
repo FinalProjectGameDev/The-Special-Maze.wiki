@@ -6,16 +6,14 @@
       1. **The player (hero) -** a human figure that will be created at the beginning of the game and destroyed at the end of the game.
       2. **Resources -** The resource will help a player in different situations during the missions and will be found in different parts of the 
            maze.Will be created at the beginning of each mazeand will be destroyed after the player moves through the maze.
+           Like:Hearing aid, dictionary, dog, glasses, handle
       3. **Minimap -** Indicate the location of the player on the map of the maze and with its help the player can find the right path in the maze for 
            missions and find objects inside the maze. Will be created at the beginning of the game and destroyed at the end of the game.
       4. **Maze-** Will be created at the beginning of the game and destroyed at the end of the game.
       5. **CanvasManager -** Will be created at the beginning of the game and destroyed at the end of the game.
       6. **Camera -** Deliver to the player what he needs to see from the scene. will be created at the beginning of the game and destroyed at the end 
             of the game.
-      7. **Hearing Aid** 
-      8. **Dictionary**
-      9. **Dog** 
-      10. **Glasses**
+      
       11. **handle**
 
 ### _Section 2 -The behaviors:_
