@@ -1,6 +1,3 @@
-### ***Market Survey***
-***
-
 **1. See No Evil:**
 
 It is a dark, isometric puzzle game that deals with voice manipulations that simulate the behavior of the blind. A difficult fantasy in which the willingly blind are afraid of <br />
