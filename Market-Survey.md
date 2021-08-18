@@ -9,8 +9,8 @@ The actor plays a character who begins as blind and during the game becomes a se
 The game deals only with blindness while our game deals with exposing the player to some disabilities. <br />
 The approaches of the two games to displaying disabilities are different but for the same purpose: raising awareness about people with disabilities. <br />
 We think our game will be more understandable to children because of its simpler background story, which is an advantage for attracting a larger audience. <br />
-Link: https://www.rockpapershotgun.com/2014/06/09/eyes-wide-shut-see-no-evil/ <br />
-Gameplay: https://www.youtube.com/watch?v=amqv4GMY3EI <br />
+[Link](https://www.rockpapershotgun.com/2014/06/09/eyes-wide-shut-see-no-evil)/ <br />
+[Gameplay](https://www.youtube.com/watch?v=amqv4GMY3EI) <br />
 
 <img src="https://user-images.githubusercontent.com/57855070/100936416-28729b80-34fa-11eb-83ad-bf20e5ba6539.jpg" width="300" height="200" />
 
