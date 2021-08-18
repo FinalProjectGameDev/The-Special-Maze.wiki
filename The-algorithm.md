@@ -2,4 +2,4 @@ The algorithm initializes a complete matrix, runs a recursive DFS algorithm taki
 
 The maze chassis matrix is loaded and saved to an external file in order to edit and load the maze chassis in advance.
 
-[The following is a description of the recursive DFS.]ׂ(https://en.wikipedia.org/wiki/Depth-first_search)
+The following is a description of the recursive [DFS]ׂ(https://en.wikipedia.org/wiki/Depth-first_search)
