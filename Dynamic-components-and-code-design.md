@@ -141,7 +141,8 @@
 
 * **What complex phenomena will be created in the world of the game, as a result of the simple rules of behavior of different objects?** <br />
     The glasses - allows the player to see more clearly the world where the world is blurred.
-----------------------------------------------------------------------------------------------------------------
+    Hearing aid - with which the deaf character can hear.
+
 ### _Section 5 - Information:_
 ***
 
