@@ -1,18 +1,7 @@
 ### ***Market Survey***
 ***
 
-**1.Ultima IV - Quest of the Avatar:**
-
-The game tells the story of Daemons, dragons, and long-dead wizards still plague the countryside and must be destroyed. The seeker on the path of the Avatar will face hostile groups composed of mixed enemy types and will survive such encounters only by strategic use of weapons and terrain.
-It is also an adventure game where the main player moves between cities where he has to do missions to reach the ultimate goal. In our game there will be no imaginary creatures.
-But in our game the missions that a player will do will be related to a certain disability and the population in each city will vary according to the disability of the stage.
-Our advantage over this game is that in our game we give players added value. <br />
-Link: https://ultima.fandom.com/wiki/Ultima_IV_Locations_Map <br />
-Gameplay: https://www.youtube.com/watch?v=nLuRW65kAmY <br />
-
-<img src="https://user-images.githubusercontent.com/57855070/100936326-011bce80-34fa-11eb-877c-1227891908b9.jpg" width="300" height="200" />
-
-**2. See No Evil:**
+**1. See No Evil:**
 
 It is a dark, isometric puzzle game that deals with voice manipulations that simulate the behavior of the blind. A difficult fantasy in which the willingly blind are afraid of <br />
 what they do not understand and are hostile to the nonconformist who opposes the rules of society (the main character). Sometimes the world seems darker with eyes open. <br />
