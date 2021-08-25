@@ -1,4 +1,4 @@
-A system that allows navigation via AI, we used this to allow the dog to find the shortest way to solve the maze since the maze was made to make adjustments that the route would be calculated in real-time. Taking into account dynamic obstacles. <br />
+A system that allows navigation via AI, we used this to allow the dog to find the shortest way to solve the maze since the maze was generator Adjustments had to be made for the route to be calculated in real-time. Taking into account dynamic obstacles. <br />
 The system is built from the definition of:<br />
 * navmesh surface- The surface on which the character can walk.
 * navmesh agent - The character in our case the dog went through the track calculated
